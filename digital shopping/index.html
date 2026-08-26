@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techno Fest 2026 | National Level Technical Symposium & Registration System</title>
+    <meta name="description" content="Official online registration portal for Techno Fest 2026. Register for Coding, Tech Quiz, Paper Presentation, Web Designing, Bug Hunting, and AI Hackathons. Generate your instant QR Digital E-Pass!">
+    <meta name="keywords" content="Techno Fest, Event Registration, Coding Competition, Hackathon, Web Design, Paper Presentation, College Fest">
+    <meta name="author" content="Techno Fest Organizing Committee">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Ambient Glowing Background Orbs -->
+    <div class="ambient-bg">
+        <div class="orb-1"></div>
+        <div class="orb-2"></div>
+        <div class="orb-3"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo-brand">
+                <div class="logo-icon">⚡</div>
+                <div>
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <span class="logo-title">TECHNO FEST</span>
+                        <span class="logo-badge">2026</span>
+                    </div>
+                </div>
+            </a>
+
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#events" class="nav-link">Events</a></li>
+                    <li><a href="#register-section" class="nav-link">Register Now</a></li>
+                    <li><a href="#find-pass" class="nav-link">Find My Pass</a></li>
+                    <li><a href="#schedule" class="nav-link">Schedule</a></li>
+                    <li><a href="#admin" class="nav-link">Admin Portal</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#register-section" class="btn btn-primary btn-sm">
+                    <span>⚡ Quick Register</span>
+                </a>
+                <button type="button" class="btn-mobile-toggle" id="btn-mobile-menu" aria-label="Toggle navigation menu">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Shell -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-pill">
+                    <span class="hero-pill-pulse"></span>
+                    <span>Registrations Open • September 18 - 19, 2026</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Ignite Innovation at <br>
+                    <span class="gradient-text">Techno Fest 2026</span>
+                </h1>
+
+                <p class="hero-subtitle">
+                    The premier inter-collegiate technical symposium. Compete in cutting-edge coding, debugging, UI/UX, AI hackathons, and paper presentations with students nationwide.
+                </p>
+
+                <!-- Live Countdown Timer -->
+                <div class="countdown-wrapper">
+                    <div class="countdown-box">
+                        <span class="countdown-num" id="days-count">00</span>
+                        <span class="countdown-label">Days</span>
+                    </div>
+                    <span class="countdown-divider">:</span>
+                    <div class="countdown-box">
+                        <span class="countdown-num" id="hours-count">00</span>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+                    <span class="countdown-divider">:</span>
+                    <div class="countdown-box">
+                        <span class="countdown-num" id="mins-count">00</span>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+                    <span class="countdown-divider">:</span>
+                    <div class="countdown-box">
+                        <span class="countdown-num" id="secs-count">00</span>
+                        <span class="countdown-label">Seconds</span>
+                    </div>
+                </div>
+
+                <!-- Call to Actions -->
+                <div class="hero-cta-group">
+                    <a href="#register-section" class="btn btn-accent btn-lg">
+                        <span>🚀 Register for Events</span>
+                    </a>
+                    <a href="#find-pass" class="btn btn-outline btn-lg">
+                        <span>🔍 Lookup Digital Pass</span>
+                    </a>
+                </div>
+
+                <!-- Live Stats Banner -->
+                <div class="stats-banner">
+                    <div class="stat-item">
+                        <span class="stat-num gradient-text" id="stat-total-reg">500+</span>
+                        <span class="stat-label">Delegates Registered</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num gradient-text" id="stat-total-events">7</span>
+                        <span class="stat-label">Featured Competitions</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num gradient-text" id="stat-total-colleges">45+</span>
+                        <span class="stat-label">Colleges Participating</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num gradient-text" id="stat-total-prize">₹1,25,000</span>
+                        <span class="stat-label">Total Cash Prizes & Awards</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Catalog Section -->
+        <section class="section" id="events">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Competitions & Challenges</span>
+                    <h2 class="section-title">Explore Fest Events</h2>
+                    <p class="section-desc">Choose from high-octane coding sprints, bug hunting challenges, design battles, research symposiums, and hackathons.</p>
+                </div>
+
+                <div class="events-grid" id="events-grid">
+                    <!-- Populated dynamically via events-data.js & app.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Student Registration Section -->
+        <section class="section" id="register-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Delegate Enrollment</span>
+                    <h2 class="section-title">Online Registration Portal</h2>
+                    <p class="section-desc">Complete the form below to lock your spot and instantly generate your verified QR Digital E-Pass.</p>
+                </div>
+
+                <div class="reg-container">
+                    <form id="registration-form" novalidate>
+                        <!-- Row 1: Student Name & College Name -->
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="studentName" class="form-label">
+                                    <span>Full Name <span class="req">*</span></span>
+                                </label>
+                                <input type="text" id="studentName" class="form-input" placeholder="e.g. Alex Morgan" required autocomplete="name">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="collegeName" class="form-label">
+                                    <span>College / University <span class="req">*</span></span>
+                                </label>
+                                <input type="text" id="collegeName" class="form-input" placeholder="e.g. National Institute of Technology" required>
+                            </div>
+                        </div>
+
+                        <!-- Row 2: Department & Year -->
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="department" class="form-label">
+                                    <span>Department / Branch <span class="req">*</span></span>
+                                </label>
+                                <input type="text" id="department" class="form-input" placeholder="e.g. Computer Science & Engineering" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="year" class="form-label">
+                                    <span>Academic Year <span class="req">*</span></span>
+                                </label>
+                                <select id="year" class="form-select" required>
+                                    <option value="" disabled selected>Select Year of Study</option>
+                                    <option value="1st Year">1st Year (Freshman)</option>
+                                    <option value="2nd Year">2nd Year (Sophomore)</option>
+                                    <option value="3rd Year">3rd Year (Junior)</option>
+                                    <option value="4th Year">4th Year (Senior)</option>
+                                    <option value="Postgraduate / Masters">Postgraduate / Masters</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Row 3: Email & Phone -->
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="email" class="form-label">
+                                    <span>Email Address <span class="req">*</span></span>
+                                </label>
+                                <input type="email" id="email" class="form-input" placeholder="e.g. student@college.edu" required autocomplete="email">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone" class="form-label">
+                                    <span>Phone Number <span class="req">*</span></span>
+                                </label>
+                                <input type="tel" id="phone" class="form-input" placeholder="e.g. +91 98765 43210" required autocomplete="tel">
+                            </div>
+                        </div>
+
+                        <!-- Event Selection (Multi-select cards) -->
+                        <div class="form-group full-width">
+                            <label class="form-label">
+                                <span>Event Selection <span class="req">*</span></span>
+                                <span class="hint">(Select one or more events to compete)</span>
+                            </label>
+                            <div class="event-checkbox-grid" id="form-events-container">
+                                <!-- Populated dynamically from events list -->
+                            </div>
+                        </div>
+
+                        <!-- Row 4: Team Name (Optional / Conditional) & Food Preference -->
+                        <div class="form-grid-2" style="margin-top: 1rem;">
+                            <div class="form-group" id="teamNameGroup">
+                                <label for="teamName" class="form-label">
+                                    <span>Team Name</span>
+                                    <span class="hint" id="teamHint">(Optional)</span>
+                                </label>
+                                <input type="text" id="teamName" class="form-input" placeholder="e.g. CyberKnights">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">
+                                    <span>Food / Lunch Preference</span>
+                                </label>
+                                <div class="pref-toggles">
+                                    <label style="display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer; color: var(--text-muted); font-size: 0.9rem;">
+                                        <input type="radio" name="foodPref" value="Veg" checked>
+                                        <span>🥗 Vegetarian</span>
+                                    </label>
+                                    <label style="display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer; color: var(--text-muted); font-size: 0.9rem;">
+                                        <input type="radio" name="foodPref" value="Non-Veg">
+                                        <span>🍗 Non-Vegetarian</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Submit CTA -->
+                        <div class="form-submit-row">
+                            <button type="submit" class="btn btn-accent btn-lg" style="width: 100%; max-width: 400px;">
+                                <span>✨ Complete Registration & Generate Pass</span>
+                            </button>
+                            <p class="form-terms-text">
+                                By registering, you agree to adhere to the code of conduct and event rules of Techno Fest 2026.
+                            </p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- "Find My Pass" Lookup Section -->
+        <section class="section" id="find-pass">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Student Self-Service</span>
+                    <h2 class="section-title">Find My Registration Pass</h2>
+                    <p class="section-desc">Already registered? Enter your Unique Registration ID, Email, or Phone Number to view and re-download your digital delegate pass.</p>
+                </div>
+
+                <div class="lookup-card">
+                    <form id="lookup-form">
+                        <div class="lookup-search-bar">
+                            <input type="text" id="lookup-query" class="form-input" placeholder="Enter Registration ID (e.g. TF26-COD-1042) or Email" required>
+                            <button type="submit" class="btn btn-primary">
+                                <span>Search</span>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div id="lookup-result-box" class="lookup-result-box"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule & Timeline Section -->
+        <section class="section" id="schedule">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Symposium Agenda</span>
+                    <h2 class="section-title">Schedule of Events</h2>
+                    <p class="section-desc">Two packed days of technical warfare, keynote talks, and award ceremonies.</p>
+                </div>
+
+                <div class="schedule-timeline">
+                    <!-- Day 1 -->
+                    <div class="timeline-day-card">
+                        <div class="day-header">
+                            <div>
+                                <h3 style="font-size: 1.3rem;">Day 1: Friday</h3>
+                                <span style="font-size: 0.82rem; color: var(--cyan);">September 18, 2026</span>
+                            </div>
+                            <span class="logo-badge">Inauguration & Track 1</span>
+                        </div>
+                        <div class="timeline-items">
+                            <div class="timeline-slot">
+                                <span class="slot-time">08:30 AM</span>
+                                <div>
+                                    <div class="slot-title">Delegate Check-In & Kit Distribution</div>
+                                    <div class="slot-venue">Main Entrance Reception Desk</div>
+                                </div>
+                            </div>
+                            <div class="timeline-slot">
+                                <span class="slot-time">09:30 AM</span>
+                                <div>
+                                    <div class="slot-title">Grand Inauguration & Keynote Address</div>
+                                    <div class="slot-venue">University Main Auditorium</div>
+                                </div>
+                            </div>
+                            <div class="timeline-slot">
+                                <span class="slot-time">10:00 AM</span>
+                                <div>
+                                    <div class="slot-title">CodeSprint Championship (Round 1 & 2)</div>
+                                    <div class="slot-venue">Computing Lab 3</div>
+                                </div>
+                            </div>
+                            <div class="timeline-slot">
+                                <span class="slot-time">11:00 AM</span>
+                                <div>
+                                    <div class="slot-title">24-Hour AI HackSprint (Kickoff)</div>
+                                    <div class="slot-venue">Incubation & Innovation Center</div>
+                                </div>
+                            </div>
+                            <div class="timeline-slot">
+                                <span class="slot-time">02:00 PM</span>
+                                <div>
+                                    <div class="slot-title">TechWhiz Battle Arena & BugHunter Elite</div>
+                                    <div class="slot-venue">Seminar Hall 1 & Systems Lab 2</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 2 -->
+                    <div class="timeline-day-card">
+                        <div class="day-header">
+                            <div>
+                                <h3 style="font-size: 1.3rem;">Day 2: Saturday</h3>
+                                <span style="font-size: 0.82rem; color: var(--purple);">September 19, 2026</span>
+                            </div>
+                            <span class="logo-badge" style="border-color: rgba(168,85,247,0.4); color: #c084fc; background: rgba(168,85,247,0.15);">Track 2 & Valedictory</span>
+                        </div>
+                        <div class="timeline-items">
+                            <div class="timeline-slot">
+                                <span class="slot-time">09:30 AM</span>
+                                <div>
+                                    <div class="slot-title">InnovateX Paper Presentation</div>
+                                    <div class="slot-venue">Conference Hall B</div>
+                                </div>
+                            </div>
+                            <div class="timeline-slot">
+                                <span class="slot-time">10:00 AM</span>
+                                <div>
+                                    <div class="slot-title">WebCraft UI/UX Showcase</div>
+                                    <div class="slot-venue">Multimedia Studio Lab</div>
+                                </div>
+                            </div>
+                            <div class="timeline-slot">
+                                <span class="slot-time">11:00 AM</span>
+                                <div>
+                                    <div class="slot-title">Hackathon Jury Evaluation & Live Demos</div>
+                                    <div class="slot-venue">Incubation Hub Pitch Deck</div>
+                                </div>
+                            </div>
+                            <div class="timeline-slot">
+                                <span class="slot-time">01:30 PM</span>
+                                <div>
+                                    <div class="slot-title">CyberClash eSports Finals</div>
+                                    <div class="slot-venue">Gaming Arena, Sports Complex</div>
+                                </div>
+                            </div>
+                            <div class="timeline-slot">
+                                <span class="slot-time">05:00 PM</span>
+                                <div>
+                                    <div class="slot-title">Valedictory & Grand Award Ceremony</div>
+                                    <div class="slot-venue">Main Auditorium</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admin Portal & Management Dashboard -->
+        <section class="section" id="admin">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Fest Administration</span>
+                    <h2 class="section-title">Organizer Management Portal</h2>
+                    <p class="section-desc">Real-time registration statistics, check-in scanner, search filters, student records, and CSV export.</p>
+                </div>
+
+                <div class="admin-wrapper">
+                    <!-- Lock Screen View -->
+                    <div id="admin-lock-screen" style="max-width: 420px; margin: 2rem auto; text-align: center;">
+                        <div style="font-size: 3rem; margin-bottom: 1rem;">🔒</div>
+                        <h3 style="margin-bottom: 0.5rem;">Admin Authentication</h3>
+                        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem;">
+                            Enter coordinator passcode to access delegate management (Default: <code style="color: var(--cyan);">admin2026</code>).
+                        </p>
+                        <form onsubmit="unlockAdmin(event)" style="display: flex; flex-direction: column; gap: 1rem;">
+                            <input type="password" id="adminPasscode" class="form-input" placeholder="Enter Admin Passcode" required>
+                            <button type="submit" class="btn btn-primary">
+                                <span>Unlock Dashboard</span> 🔓
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Unlocked Dashboard View -->
+                    <div id="admin-dashboard-content" style="display: none;">
+                        <div class="admin-header-row">
+                            <div>
+                                <h3 style="font-size: 1.4rem;">Admin Control Center</h3>
+                                <p style="font-size: 0.85rem; color: var(--text-muted);">Live database synchronization active</p>
+                            </div>
+                            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                                <button type="button" class="btn btn-emerald btn-sm" onclick="exportRegistrationsToCSV()">
+                                    <span>📥 Export to CSV</span>
+                                </button>
+                                <button type="button" class="btn btn-outline btn-sm" onclick="resetDatabaseToDefault()" title="Reset database to initial demo state">
+                                    <span>🔄 Reset Demo Data</span>
+                                </button>
+                                <button type="button" class="btn btn-outline btn-sm" onclick="lockAdmin()">
+                                    <span>🔒 Lock Portal</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Real-time Summary Cards -->
+                        <div class="admin-stats-grid">
+                            <div class="admin-stat-card">
+                                <div class="admin-stat-header">
+                                    <span>Total Registrations</span>
+                                    <span>👥</span>
+                                </div>
+                                <div class="admin-stat-val" id="admin-total-reg">0</div>
+                                <div class="admin-stat-sub"><span>↑ Live Sync</span></div>
+                            </div>
+                            <div class="admin-stat-card">
+                                <div class="admin-stat-header">
+                                    <span>Checked In</span>
+                                    <span>✅</span>
+                                </div>
+                                <div class="admin-stat-val" style="color: var(--emerald);" id="admin-checked-in">0</div>
+                                <div class="admin-stat-sub"><span>On Campus</span></div>
+                            </div>
+                            <div class="admin-stat-card">
+                                <div class="admin-stat-header">
+                                    <span>Pending Check-in</span>
+                                    <span>⏳</span>
+                                </div>
+                                <div class="admin-stat-val" style="color: var(--amber);" id="admin-pending">0</div>
+                                <div class="admin-stat-sub" style="color: var(--amber);"><span>Awaiting arrival</span></div>
+                            </div>
+                            <div class="admin-stat-card">
+                                <div class="admin-stat-header">
+                                    <span>Institutions</span>
+                                    <span>🏛️</span>
+                                </div>
+                                <div class="admin-stat-val" id="admin-colleges">0</div>
+                                <div class="admin-stat-sub"><span>Unique Colleges</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Event Distribution Chart Section -->
+                        <div class="admin-chart-section">
+                            <div style="display: flex; justify-content: space-between; align-items: center;">
+                                <h4 style="font-size: 1.05rem;">Event-Wise Registration Breakdown</h4>
+                                <span style="font-size: 0.78rem; color: var(--text-dim);">Live Enrollment Distribution</span>
+                            </div>
+                            <div class="chart-bars-list" id="admin-event-chart-bars">
+                                <!-- Populated dynamically -->
+                            </div>
+                        </div>
+
+                        <!-- Search & Filter Controls -->
+                        <div class="admin-table-toolbar">
+                            <div class="search-box-wrap">
+                                <input type="text" id="admin-search-input" placeholder="Search by name, ID (e.g. TF26-COD), college, email, or team...">
+                            </div>
+
+                            <div class="table-filter-group">
+                                <select id="admin-event-filter" class="form-select" style="min-width: 170px; padding: 0.65rem 0.85rem; font-size: 0.85rem;">
+                                    <option value="all">All Events</option>
+                                </select>
+                                <select id="admin-status-filter" class="form-select" style="min-width: 140px; padding: 0.65rem 0.85rem; font-size: 0.85rem;">
+                                    <option value="all">All Status</option>
+                                    <option value="Checked In">Checked In</option>
+                                    <option value="Pending">Pending</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div style="font-size: 0.8rem; color: var(--text-dim); margin-bottom: 0.75rem;" id="admin-table-count">
+                            Showing records
+                        </div>
+
+                        <!-- Registrations Table -->
+                        <div class="table-responsive">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Registration ID</th>
+                                        <th>Student / Email</th>
+                                        <th>College & Dept</th>
+                                        <th>Registered Events</th>
+                                        <th>Team</th>
+                                        <th>Check-in Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admin-table-body">
+                                    <!-- Populated dynamically -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Digital E-Pass & ID Badge Modal -->
+    <div class="modal-overlay" id="pass-modal">
+        <div class="modal-content">
+            <button type="button" class="modal-close-btn" onclick="closePassModal()" aria-label="Close pass modal">✕</button>
+            
+            <div style="text-align: center; margin-bottom: 0.5rem;">
+                <span class="logo-badge" style="background: rgba(16,185,129,0.15); color: #34d399; border-color: rgba(16,185,129,0.3);">✓ Registration Confirmed</span>
+                <h3 style="font-size: 1.4rem; margin-top: 0.4rem;">Digital Delegate E-Pass</h3>
+            </div>
+
+            <!-- Pass Render Area (Print-optimized) -->
+            <div class="pass-card-render" id="pass-card-render">
+                <div class="pass-lanyard-hole"></div>
+
+                <div class="pass-header">
+                    <div class="pass-fest-name">⚡ TECHNO FEST 2026</div>
+                    <span class="pass-badge-type">OFFICIAL DELEGATE</span>
+                </div>
+
+                <div class="pass-body">
+                    <div>
+                        <div class="pass-avatar-name">
+                            <div class="pass-avatar" id="pass-avatar-text">AM</div>
+                            <div>
+                                <h4 class="pass-name" id="pass-student-name">Student Name</h4>
+                                <div class="pass-college" id="pass-college-name">College Name</div>
+                            </div>
+                        </div>
+
+                        <div class="pass-meta-grid">
+                            <div>
+                                <span class="pass-meta-label">Department</span>
+                                <div class="pass-meta-value" id="pass-dept">CSE</div>
+                            </div>
+                            <div>
+                                <span class="pass-meta-label">Academic Year</span>
+                                <div class="pass-meta-value" id="pass-year">3rd Year</div>
+                            </div>
+                            <div>
+                                <span class="pass-meta-label">Contact Email</span>
+                                <div class="pass-meta-value" id="pass-email" style="font-size: 0.75rem;">email@college.edu</div>
+                            </div>
+                            <div>
+                                <span class="pass-meta-label">Team Name</span>
+                                <div class="pass-meta-value" id="pass-team">—</div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="pass-meta-label">Registration ID</span>
+                            <div class="pass-reg-id-display" id="pass-reg-id">TF26-COD-0000</div>
+                        </div>
+                    </div>
+
+                    <!-- Live QR Code -->
+                    <div class="pass-qr-column">
+                        <div class="pass-qr-box" id="pass-qrcode">
+                            <!-- QR Canvas drawn here -->
+                        </div>
+                        <span class="pass-qr-caption">Scan to Verify</span>
+                    </div>
+                </div>
+
+                <div class="pass-events-registered">
+                    <div class="pass-events-label">Registered Events</div>
+                    <div class="pass-event-chips" id="pass-events-chips"></div>
+                </div>
+
+                <div class="pass-footer-strip">
+                    <span>Venue: Campus Main Auditorium</span>
+                    <span>Valid: Sep 18-19, 2026</span>
+                </div>
+            </div>
+
+            <!-- Pass Actions -->
+            <div class="pass-modal-actions">
+                <button type="button" class="btn btn-primary" onclick="printPass()">
+                    <span>🖨️ Print / Save PDF Pass</span>
+                </button>
+                <button type="button" class="btn btn-outline" onclick="closePassModal()">
+                    <span>Close</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Registration Modal (Admin) -->
+    <div class="modal-overlay" id="edit-modal">
+        <div class="modal-content" style="max-width: 500px;">
+            <button type="button" class="modal-close-btn" onclick="closeEditModal()" aria-label="Close edit modal">✕</button>
+            <h3 style="font-size: 1.3rem; margin-bottom: 1.25rem;">✏️ Edit Delegate Information</h3>
+            
+            <form id="edit-form" onsubmit="handleEditSubmit(event)">
+                <div class="form-group">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" id="edit-studentName" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">College Name</label>
+                    <input type="text" id="edit-collegeName" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Department</label>
+                    <input type="text" id="edit-department" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Year of Study</label>
+                    <select id="edit-year" class="form-select" required>
+                        <option value="1st Year">1st Year</option>
+                        <option value="2nd Year">2nd Year</option>
+                        <option value="3rd Year">3rd Year</option>
+                        <option value="4th Year">4th Year</option>
+                        <option value="Postgraduate / Masters">Postgraduate / Masters</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" id="edit-email" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Phone</label>
+                    <input type="tel" id="edit-phone" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Team Name</label>
+                    <input type="text" id="edit-teamName" class="form-input">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Status</label>
+                    <select id="edit-status" class="form-select">
+                        <option value="Pending">Pending</option>
+                        <option value="Checked In">Checked In</option>
+                    </select>
+                </div>
+
+                <div style="display: flex; gap: 0.75rem; justify-content: flex-end; margin-top: 1.5rem;">
+                    <button type="button" class="btn btn-outline" onclick="closeEditModal()">Cancel</button>
+                    <button type="submit" class="btn btn-emerald">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container"></div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                        <span style="font-size: 1.3rem;">⚡</span>
+                        <h3 style="font-size: 1.2rem;">TECHNO FEST 2026</h3>
+                    </div>
+                    <p>
+                        A national inter-collegiate technical festival dedicated to fostering innovation, competitive coding, research excellence, and next-generation engineering.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#events">Competitions</a></li>
+                        <li><a href="#register-section">Registration Form</a></li>
+                        <li><a href="#find-pass">Lookup My Pass</a></li>
+                        <li><a href="#schedule">Event Schedule</a></li>
+                        <li><a href="#admin">Admin Portal</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Event Tracks</h4>
+                    <ul class="footer-links">
+                        <li><a href="#events">CodeSprint Pro</a></li>
+                        <li><a href="#events">TechWhiz Quiz</a></li>
+                        <li><a href="#events">InnovateX Papers</a></li>
+                        <li><a href="#events">BugHunter Elite</a></li>
+                        <li><a href="#events">WebCraft UI/UX</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Support</h4>
+                    <ul class="footer-links">
+                        <li style="color: var(--text-dim);">📍 University Tech Grounds</li>
+                        <li style="color: var(--text-dim);">📧 info@technofest2026.edu</li>
+                        <li style="color: var(--text-dim);">📞 +91 98765 43210</li>
+                        <li style="color: var(--cyan); margin-top: 0.5rem;">Help Desk Active 24/7</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 Techno Fest Organizing Committee. All rights reserved.</span>
+                <span>Designed & Engineered with ❤️ for Young Innovators.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/qrcode.min.js"></script>
+    <script src="js/confetti.js"></script>
+    <script src="js/events-data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

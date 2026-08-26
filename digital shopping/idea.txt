@@ -1,0 +1,41 @@
+💡 Project Idea: Techno Fest Registration System
+
+Students can register online for different events conducted during the Techno Fest.
+
+📝 Registration Form Fields
+Student Name
+College Name
+Department
+Year
+Email
+Phone Number
+Event Selection
+Coding
+Quiz
+Paper Presentation
+Debugging
+Web Designing
+Team Name (optional)
+Submit button
+⚙️ Simple Working
+
+Student → Fill Form → Submit → Data Saved → Registration Successful
+
+⭐ Extra simple features
+Generate a Registration ID
+Display “Registration Successful”
+Admin can view registered students
+Search registration by name/ID
+🛠️ Technologies
+
+For a beginner project:
+
+HTML – Form design
+CSS – Styling
+JavaScript – Validation
+PHP + MySQL – Store registration details
+
+Project title:
+👉 “Techno Fest Event Registration System”
+
+This is small enough to finish quickly but still looks like a proper college project.
